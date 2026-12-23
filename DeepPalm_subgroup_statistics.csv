@@ -1,0 +1,197 @@
+panel,subgroup_type,subgroup,n_total,n_positive,n_negative,model,AUROC,AUROC_CI95_low,AUROC_CI95_high,CI_method
+A,Number of cysteine residues in the peptide window,1,525,362,163,Deep-Palm,0.910568416771176,0.8835412330297066,0.9375956005126451,DeLong
+A,Number of cysteine residues in the peptide window,1,525,362,163,pCysMod,0.7880469782733959,0.760404701882348,0.8156892546644438,DeLong
+A,Number of cysteine residues in the peptide window,1,525,362,163,GPS-Palm,0.7254601226993865,0.6760712472328534,0.7748489981659195,DeLong
+A,Number of cysteine residues in the peptide window,1,525,362,163,MusiteDeep,0.520955496051249,0.4661562314254362,0.5757547606770614,DeLong
+A,Number of cysteine residues in the peptide window,2,325,137,188,Deep-Palm,0.8815421649324429,0.845625318072812,0.9174590117920739,DeLong
+A,Number of cysteine residues in the peptide window,2,325,137,188,pCysMod,0.8177900295076875,0.775245705966562,0.8603343530488131,DeLong
+A,Number of cysteine residues in the peptide window,2,325,137,188,GPS-Palm,0.7625019412952321,0.7093350711648966,0.8156688114255678,DeLong
+A,Number of cysteine residues in the peptide window,2,325,137,188,MusiteDeep,0.5906002484857896,0.5275780296376256,0.6536224673339539,DeLong
+A,Number of cysteine residues in the peptide window,3,162,57,105,Deep-Palm,0.8486215538847117,0.7881509221796391,0.9090921855897846,DeLong
+A,Number of cysteine residues in the peptide window,3,162,57,105,pCysMod,0.7944026733500418,0.728717763144769,0.8600875835553143,DeLong
+A,Number of cysteine residues in the peptide window,3,162,57,105,GPS-Palm,0.8330827067669173,0.7717831689706567,0.8943822445631777,DeLong
+A,Number of cysteine residues in the peptide window,3,162,57,105,MusiteDeep,0.7437761069340016,0.6656489990441556,0.8219032148238479,DeLong
+A,Number of cysteine residues in the peptide window,≥4,168,27,141,Deep-Palm,0.7953769372209089,0.713845973294835,0.8769079011469827,DeLong
+A,Number of cysteine residues in the peptide window,≥4,168,27,141,pCysMod,0.719070133963751,0.620323081187155,0.817817186740347,DeLong
+A,Number of cysteine residues in the peptide window,≥4,168,27,141,GPS-Palm,0.6698187549251379,0.559189005907541,0.7804485039427348,DeLong
+A,Number of cysteine residues in the peptide window,≥4,168,27,141,MusiteDeep,0.6037562385080115,0.49274298395118066,0.7147694930648424,DeLong
+B,Distance to the nearest cysteine residue,1–2,126,40,86,Deep-Palm,0.8433139534883721,0.7748470288982787,0.9117808780784658,DeLong
+B,Distance to the nearest cysteine residue,1–2,126,40,86,pCysMod,0.8023255813953488,0.7207058930792076,0.8839452697114902,DeLong
+B,Distance to the nearest cysteine residue,1–2,126,40,86,GPS-Palm,0.7162790697674418,0.6177265847876766,0.814831554747207,DeLong
+B,Distance to the nearest cysteine residue,1–2,126,40,86,MusiteDeep,0.6635174418604651,0.5594734466080064,0.7675614371129239,DeLong
+B,Distance to the nearest cysteine residue,3–4,156,42,114,Deep-Palm,0.8602756892230576,0.7984517031052838,0.9220996753408315,DeLong
+B,Distance to the nearest cysteine residue,3–4,156,42,114,pCysMod,0.81203007518797,0.7367586314957066,0.8873015188802331,DeLong
+B,Distance to the nearest cysteine residue,3–4,156,42,114,GPS-Palm,0.774749373433584,0.6906859829259742,0.8588127639411938,DeLong
+B,Distance to the nearest cysteine residue,3–4,156,42,114,MusiteDeep,0.6523600668337509,0.5540057801427515,0.7507143535247506,DeLong
+B,Distance to the nearest cysteine residue,5–6,88,27,61,Deep-Palm,0.859137826350941,0.775530654343147,0.942744998358735,DeLong
+B,Distance to the nearest cysteine residue,5–6,88,27,61,pCysMod,0.8087431693989072,0.7125282891263002,0.904958049671514,DeLong
+B,Distance to the nearest cysteine residue,5–6,88,27,61,GPS-Palm,0.8445658773527626,0.7623846563312504,0.9267470983742749,DeLong
+B,Distance to the nearest cysteine residue,5–6,88,27,61,MusiteDeep,0.7592592592592592,0.6538551011739656,0.864663417344553,DeLong
+B,Distance to the nearest cysteine residue,>6,787,458,329,Deep-Palm,0.9125243891108428,0.8928981335480387,0.9321506446736466,DeLong
+B,Distance to the nearest cysteine residue,>6,787,458,329,pCysMod,0.7880934683638391,0.7641139933754236,0.8120729433522546,DeLong
+B,Distance to the nearest cysteine residue,>6,787,458,329,GPS-Palm,0.7630108440291474,0.728340262472749,0.7976814255855461,DeLong
+B,Distance to the nearest cysteine residue,>6,787,458,329,MusiteDeep,0.5760674798582446,0.5354178617471284,0.6167170979693606,DeLong
+C,Distance from the carboxyl terminus,1–20,64,23,41,Deep-Palm,0.992576882290562,0.980147279979026,1.0,DeLong
+C,Distance from the carboxyl terminus,1–20,64,23,41,pCysMod,0.7757158006362672,0.6600546789885059,0.8913769222840285,DeLong
+C,Distance from the carboxyl terminus,1–20,64,23,41,GPS-Palm,0.44220572640509015,0.3003059643184332,0.5841054884917469,DeLong
+C,Distance from the carboxyl terminus,1–20,64,23,41,MusiteDeep,0.288441145281018,0.15760105415533038,0.4192812364067056,DeLong
+C,Distance from the carboxyl terminus,21–40,63,34,29,Deep-Palm,0.8630831643002028,0.769590405891007,0.9565759227093986,DeLong
+C,Distance from the carboxyl terminus,21–40,63,34,29,pCysMod,0.7560851926977687,0.6665492098615506,0.8456211755339873,DeLong
+C,Distance from the carboxyl terminus,21–40,63,34,29,GPS-Palm,0.6855983772819473,0.5528921407236526,0.8183046138402422,DeLong
+C,Distance from the carboxyl terminus,21–40,63,34,29,MusiteDeep,0.6095334685598377,0.4694458337431787,0.7496211033764971,DeLong
+C,Distance from the carboxyl terminus,41–60,57,30,27,Deep-Palm,0.882716049382716,0.7894957926269343,0.9759363061384979,DeLong
+C,Distance from the carboxyl terminus,41–60,57,30,27,pCysMod,0.75,0.6590109562689983,0.8409890437310019,DeLong
+C,Distance from the carboxyl terminus,41–60,57,30,27,GPS-Palm,0.7864197530864198,0.6640433159923523,0.9087961901804872,DeLong
+C,Distance from the carboxyl terminus,41–60,57,30,27,MusiteDeep,0.6,0.44998399209668183,0.7500160079033181,DeLong
+C,Distance from the carboxyl terminus,>60,996,496,500,Deep-Palm,0.9036612903225806,0.8855305902628811,0.9217919903822805,DeLong
+C,Distance from the carboxyl terminus,>60,996,496,500,pCysMod,0.797717741935484,0.7748676137898888,0.8205678700810789,DeLong
+C,Distance from the carboxyl terminus,>60,996,496,500,GPS-Palm,0.7909395161290321,0.7629052124613345,0.8189738197967298,DeLong
+C,Distance from the carboxyl terminus,>60,996,496,500,MusiteDeep,0.5954375000000001,0.5603502067033133,0.6305247932966866,DeLong
+D,Distance from the amino terminus,1–20,50,10,40,Deep-Palm,0.9924999999999999,0.9760044450492718,1.0,DeLong
+D,Distance from the amino terminus,1–20,50,10,40,pCysMod,0.6124999999999999,0.4159233813109515,0.8090766186890486,DeLong
+D,Distance from the amino terminus,1–20,50,10,40,GPS-Palm,0.4525,0.26696253819439847,0.6380374618056017,DeLong
+D,Distance from the amino terminus,1–20,50,10,40,MusiteDeep,0.29125,0.07451267077727045,0.5079873292227295,DeLong
+D,Distance from the amino terminus,21–40,59,33,26,Deep-Palm,0.9230769230769231,0.8565718161227154,0.9895820300311307,DeLong
+D,Distance from the amino terminus,21–40,59,33,26,pCysMod,0.8193473193473194,0.7251944570964038,0.913500181598235,DeLong
+D,Distance from the amino terminus,21–40,59,33,26,GPS-Palm,0.7342657342657343,0.5970405615626786,0.87149090696879,DeLong
+D,Distance from the amino terminus,21–40,59,33,26,MusiteDeep,0.5477855477855478,0.39802190797107095,0.6975491876000244,DeLong
+D,Distance from the amino terminus,41–60,60,39,21,Deep-Palm,0.9120879120879122,0.8354027091153107,0.9887731150605137,DeLong
+D,Distance from the amino terminus,41–60,60,39,21,pCysMod,0.782051282051282,0.7032201994002161,0.8608823647023478,DeLong
+D,Distance from the amino terminus,41–60,60,39,21,GPS-Palm,0.8217338217338217,0.711087350492657,0.9323802929749864,DeLong
+D,Distance from the amino terminus,41–60,60,39,21,MusiteDeep,0.637973137973138,0.4885565505595833,0.787389725386693,DeLong
+D,Distance from the amino terminus,>60,1011,501,510,Deep-Palm,0.8955696450236781,0.8764927825845248,0.9146465074628314,DeLong
+D,Distance from the amino terminus,>60,1011,501,510,pCysMod,0.7974208445853392,0.7750739516093166,0.8197677375613615,DeLong
+D,Distance from the amino terminus,>60,1011,501,510,GPS-Palm,0.7834859692379945,0.7551395756489268,0.8118323628270623,DeLong
+D,Distance from the amino terminus,>60,1011,501,510,MusiteDeep,0.5963426088998475,0.561527083372231,0.6311581344274633,DeLong
+E,Biological process terms,positive regulation of transcription by RNA polymerase II [GO:0045944],49,25,24,Deep-Palm,0.915,0.8407461780698395,0.9892538219301608,DeLong
+E,Biological process terms,positive regulation of transcription by RNA polymerase II [GO:0045944],49,25,24,pCysMod,0.805,0.699011871491576,0.9109881285084241,DeLong
+E,Biological process terms,positive regulation of transcription by RNA polymerase II [GO:0045944],49,25,24,GPS-Palm,0.795,0.6585637979501191,0.931436202049881,DeLong
+E,Biological process terms,positive regulation of transcription by RNA polymerase II [GO:0045944],49,25,24,MusiteDeep,0.5441666666666667,0.377880817163161,0.7104525161701721,DeLong
+E,Biological process terms,regulation of transcription by RNA polymerase II [GO:0006357],42,12,30,Deep-Palm,0.8805555555555555,0.7679097090456514,0.9932014020654595,DeLong
+E,Biological process terms,regulation of transcription by RNA polymerase II [GO:0006357],42,12,30,pCysMod,0.9166666666666667,0.8065493792658489,1.0,DeLong
+E,Biological process terms,regulation of transcription by RNA polymerase II [GO:0006357],42,12,30,GPS-Palm,0.7027777777777778,0.5290881019876105,0.876467453567945,DeLong
+E,Biological process terms,regulation of transcription by RNA polymerase II [GO:0006357],42,12,30,MusiteDeep,0.538888888888889,0.3367158306477893,0.7410619471299886,DeLong
+E,Biological process terms,response to xenobiotic stimulus [GO:0009410],41,35,6,Deep-Palm,0.9095238095238096,0.740287050126917,1.0,DeLong
+E,Biological process terms,response to xenobiotic stimulus [GO:0009410],41,35,6,pCysMod,0.6833333333333332,0.551415302067074,0.8152513645995931,DeLong
+E,Biological process terms,response to xenobiotic stimulus [GO:0009410],41,35,6,GPS-Palm,0.38571428571428573,0.06397690714206383,0.7074516642865075,DeLong
+E,Biological process terms,response to xenobiotic stimulus [GO:0009410],41,35,6,MusiteDeep,0.40952380952380957,0.1522063802428193,0.6668412388047995,DeLong
+E,Biological process terms,negative regulation of transcription by RNA polymerase II [GO:0000122],38,22,16,Deep-Palm,0.9119318181818181,0.8073213360070102,1.0,DeLong
+E,Biological process terms,negative regulation of transcription by RNA polymerase II [GO:0000122],38,22,16,pCysMod,0.8636363636363636,0.7683959257069456,0.9588768015657815,DeLong
+E,Biological process terms,negative regulation of transcription by RNA polymerase II [GO:0000122],38,22,16,GPS-Palm,0.6193181818181818,0.42777378050088466,0.8108625831354791,DeLong
+E,Biological process terms,negative regulation of transcription by RNA polymerase II [GO:0000122],38,22,16,MusiteDeep,0.3579545454545454,0.17108247202105664,0.5448266188880342,DeLong
+E,Biological process terms,proteolysis [GO:0006508],32,5,27,Deep-Palm,0.9111111111111112,0.732753294232132,1.0,DeLong
+E,Biological process terms,proteolysis [GO:0006508],32,5,27,pCysMod,0.8925925925925926,0.6818373926390787,1.0,DeLong
+E,Biological process terms,proteolysis [GO:0006508],32,5,27,GPS-Palm,0.8296296296296297,0.6394375481076398,1.0,DeLong
+E,Biological process terms,proteolysis [GO:0006508],32,5,27,MusiteDeep,0.5851851851851851,0.3293787298948778,0.8409916404754927,DeLong
+E,Biological process terms,positive regulation of gene expression [GO:0010628],29,17,12,Deep-Palm,0.8823529411764706,0.7303871638840641,1.0,DeLong
+E,Biological process terms,positive regulation of gene expression [GO:0010628],29,17,12,pCysMod,0.8235294117647058,0.7064498332198035,0.9406089903096082,DeLong
+E,Biological process terms,positive regulation of gene expression [GO:0010628],29,17,12,GPS-Palm,0.8529411764705882,0.7123036005054268,0.9935787524357493,DeLong
+E,Biological process terms,positive regulation of gene expression [GO:0010628],29,17,12,MusiteDeep,0.7745098039215687,0.6026212790991089,0.9463983287440282,DeLong
+E,Biological process terms,negative regulation of apoptotic process [GO:0043066],27,16,11,Deep-Palm,0.9147727272727273,0.8127081441074766,1.0,DeLong
+E,Biological process terms,negative regulation of apoptotic process [GO:0043066],27,16,11,pCysMod,0.8295454545454545,0.698606764073618,0.9604841450172912,DeLong
+E,Biological process terms,negative regulation of apoptotic process [GO:0043066],27,16,11,GPS-Palm,0.8806818181818182,0.7460616686615629,1.0,DeLong
+E,Biological process terms,negative regulation of apoptotic process [GO:0043066],27,16,11,MusiteDeep,0.71875,0.5147221133414889,0.9227778866585111,DeLong
+E,Biological process terms,protein stabilization [GO:0050821],25,24,1,Deep-Palm,0.75,0.0,1.0,DeLong
+E,Biological process terms,protein stabilization [GO:0050821],25,24,1,pCysMod,0.8958333333333333,0.0,1.0,DeLong
+E,Biological process terms,protein stabilization [GO:0050821],25,24,1,GPS-Palm,0.8333333333333334,0.0,1.0,DeLong
+E,Biological process terms,protein stabilization [GO:0050821],25,24,1,MusiteDeep,0.3125,0.0,1.0,DeLong
+E,Biological process terms,signal transduction [GO:0007165],25,7,18,Deep-Palm,0.880952380952381,0.7396562325929507,1.0,DeLong
+E,Biological process terms,signal transduction [GO:0007165],25,7,18,pCysMod,0.9126984126984127,0.7570847264112777,1.0,DeLong
+E,Biological process terms,signal transduction [GO:0007165],25,7,18,GPS-Palm,0.8492063492063492,0.6960666593947908,1.0,DeLong
+E,Biological process terms,signal transduction [GO:0007165],25,7,18,MusiteDeep,0.8253968253968255,0.6603435861682216,0.9904500646254293,DeLong
+E,Biological process terms,protein ubiquitination [GO:0016567],24,2,22,Deep-Palm,0.5909090909090908,0.19774176669310428,0.9840764151250774,DeLong
+E,Biological process terms,protein ubiquitination [GO:0016567],24,2,22,pCysMod,0.75,0.2600090038649865,1.0,DeLong
+E,Biological process terms,protein ubiquitination [GO:0016567],24,2,22,GPS-Palm,0.47727272727272724,0.0,1.0,DeLong
+E,Biological process terms,protein ubiquitination [GO:0016567],24,2,22,MusiteDeep,0.6136363636363636,0.0,1.0,DeLong
+E,Biological process terms,spermatogenesis [GO:0007283],24,18,6,Deep-Palm,0.962962962962963,0.8945484342129387,1.0,DeLong
+E,Biological process terms,spermatogenesis [GO:0007283],24,18,6,pCysMod,0.8518518518518519,0.7123308172562856,0.9913728864474182,DeLong
+E,Biological process terms,spermatogenesis [GO:0007283],24,18,6,GPS-Palm,0.8796296296296297,0.7313052410502076,1.0,DeLong
+E,Biological process terms,spermatogenesis [GO:0007283],24,18,6,MusiteDeep,0.4027777777777778,0.0740332036881754,0.7315223518673799,DeLong
+E,Biological process terms,cell adhesion [GO:0007155],24,17,7,Deep-Palm,0.9411764705882353,0.8258844714976439,1.0,DeLong
+E,Biological process terms,cell adhesion [GO:0007155],24,17,7,pCysMod,0.6764705882352942,0.5593910096903916,0.7935501667801963,DeLong
+E,Biological process terms,cell adhesion [GO:0007155],24,17,7,GPS-Palm,0.9747899159663866,0.9186337291161645,1.0,DeLong
+E,Biological process terms,cell adhesion [GO:0007155],24,17,7,MusiteDeep,0.6722689075630253,0.38138451472448426,0.9631533004015658,DeLong
+E,Biological process terms,regulation of DNA-templated transcription [GO:0006355],22,4,18,Deep-Palm,0.9305555555555556,0.8199475523079823,1.0,DeLong
+E,Biological process terms,regulation of DNA-templated transcription [GO:0006355],22,4,18,pCysMod,1.0,1.0,1.0,DeLong
+E,Biological process terms,regulation of DNA-templated transcription [GO:0006355],22,4,18,GPS-Palm,0.8333333333333334,0.6561767148023535,1.0,DeLong
+E,Biological process terms,regulation of DNA-templated transcription [GO:0006355],22,4,18,MusiteDeep,0.7361111111111112,0.489136833585379,0.9830853886368434,DeLong
+E,Biological process terms,response to nutrient [GO:0007584],21,20,1,Deep-Palm,1.0,0.0,1.0,DeLong
+E,Biological process terms,response to nutrient [GO:0007584],21,20,1,pCysMod,0.875,0.0,1.0,DeLong
+E,Biological process terms,response to nutrient [GO:0007584],21,20,1,GPS-Palm,1.0,0.0,1.0,DeLong
+E,Biological process terms,response to nutrient [GO:0007584],21,20,1,MusiteDeep,0.925,0.0,1.0,DeLong
+E,Biological process terms,response to zinc ion [GO:0010043],21,19,2,Deep-Palm,1.0,1.0,1.0,DeLong
+E,Biological process terms,response to zinc ion [GO:0010043],21,19,2,pCysMod,0.6052631578947368,0.5110950450675183,0.699431270721956,DeLong
+E,Biological process terms,response to zinc ion [GO:0010043],21,19,2,GPS-Palm,0.9473684210526316,0.82220391941681,1.0,DeLong
+E,Biological process terms,response to zinc ion [GO:0010043],21,19,2,MusiteDeep,0.9473684210526315,0.8442124218663132,1.0,DeLong
+E,Biological process terms,lipid metabolic process [GO:0006629],20,13,7,Deep-Palm,0.956043956043956,0.8759370202440048,1.0,DeLong
+E,Biological process terms,lipid metabolic process [GO:0006629],20,13,7,pCysMod,0.8846153846153846,0.7654240322491227,1.0,DeLong
+E,Biological process terms,lipid metabolic process [GO:0006629],20,13,7,GPS-Palm,0.9340659340659341,0.8274579475774974,1.0,DeLong
+E,Biological process terms,lipid metabolic process [GO:0006629],20,13,7,MusiteDeep,0.5494505494505495,0.26711835343413404,0.831782745466965,DeLong
+E,Biological process terms,calcium ion transport [GO:0006816],20,15,5,Deep-Palm,0.84,0.6516827882957619,1.0,DeLong
+E,Biological process terms,calcium ion transport [GO:0006816],20,15,5,pCysMod,0.8666666666666667,0.7508451742569622,0.9824881590763712,DeLong
+E,Biological process terms,calcium ion transport [GO:0006816],20,15,5,GPS-Palm,0.7733333333333333,0.5081138406588923,1.0,DeLong
+E,Biological process terms,calcium ion transport [GO:0006816],20,15,5,MusiteDeep,0.6533333333333333,0.39500867807609263,0.911657988590574,DeLong
+E,Biological process terms,G protein-coupled receptor signaling pathway [GO:0007186],20,11,9,Deep-Palm,0.8686868686868687,0.693615038054819,1.0,DeLong
+E,Biological process terms,G protein-coupled receptor signaling pathway [GO:0007186],20,11,9,pCysMod,0.7272727272727273,0.5157993414699567,0.9387461130754977,DeLong
+E,Biological process terms,G protein-coupled receptor signaling pathway [GO:0007186],20,11,9,GPS-Palm,0.7272727272727273,0.4945770363567817,0.9599684181886727,DeLong
+E,Biological process terms,G protein-coupled receptor signaling pathway [GO:0007186],20,11,9,MusiteDeep,0.6515151515151515,0.3998049885119737,0.9032253145183293,DeLong
+E,Biological process terms,actin cytoskeleton organization [GO:0030036],20,18,2,Deep-Palm,0.6111111111111112,0.31349736549273194,0.9087248567294894,DeLong
+E,Biological process terms,actin cytoskeleton organization [GO:0030036],20,18,2,pCysMod,0.9166666666666667,0.828088357401177,1.0,DeLong
+E,Biological process terms,actin cytoskeleton organization [GO:0030036],20,18,2,GPS-Palm,0.7777777777777778,0.4215015714727925,1.0,DeLong
+E,Biological process terms,actin cytoskeleton organization [GO:0030036],20,18,2,MusiteDeep,0.6944444444444444,0.18474487847388787,1.0,DeLong
+F,Cellular component terms,cytoplasm [GO:0005737],347,222,125,Deep-Palm,0.9079639639639641,0.8767702624068663,0.9391576655210616,DeLong
+F,Cellular component terms,cytoplasm [GO:0005737],347,222,125,pCysMod,0.8506126126126126,0.8169166260354114,0.8843085991898135,DeLong
+F,Cellular component terms,cytoplasm [GO:0005737],347,222,125,GPS-Palm,0.756882882882883,0.7012884195286644,0.8124773462371015,DeLong
+F,Cellular component terms,cytoplasm [GO:0005737],347,222,125,MusiteDeep,0.5482702702702702,0.48254320528218814,0.613997335258352,DeLong
+F,Cellular component terms,plasma membrane [GO:0005886],340,197,143,Deep-Palm,0.8965602924993789,0.8642413607030491,0.9288792242957084,DeLong
+F,Cellular component terms,plasma membrane [GO:0005886],340,197,143,pCysMod,0.7949309573675055,0.7577176840004473,0.832144230734564,DeLong
+F,Cellular component terms,plasma membrane [GO:0005886],340,197,143,GPS-Palm,0.8178800894536935,0.771859000438283,0.863901178469104,DeLong
+F,Cellular component terms,plasma membrane [GO:0005886],340,197,143,MusiteDeep,0.6941535621738667,0.6383466612548436,0.74996046309289,DeLong
+F,Cellular component terms,cytosol [GO:0005829],291,207,84,Deep-Palm,0.9037267080745341,0.8694484455061718,0.9380049706428969,DeLong
+F,Cellular component terms,cytosol [GO:0005829],291,207,84,pCysMod,0.8249079825166783,0.7846962102365606,0.8651197547967951,DeLong
+F,Cellular component terms,cytosol [GO:0005829],291,207,84,GPS-Palm,0.7971302047389005,0.7347326969090595,0.8595277125687417,DeLong
+F,Cellular component terms,cytosol [GO:0005829],291,207,84,MusiteDeep,0.5168507016333104,0.43838513492766257,0.5953162683389577,DeLong
+F,Cellular component terms,nucleus [GO:0005634],284,132,152,Deep-Palm,0.913676236044657,0.8796409233681558,0.9477115487211584,DeLong
+F,Cellular component terms,nucleus [GO:0005634],284,132,152,pCysMod,0.8632874800637959,0.8230833405534879,0.9034916195741036,DeLong
+F,Cellular component terms,nucleus [GO:0005634],284,132,152,GPS-Palm,0.7526913875598086,0.6954696394414839,0.8099131356781335,DeLong
+F,Cellular component terms,nucleus [GO:0005634],284,132,152,MusiteDeep,0.507899720893142,0.44045903287169397,0.5753404089145897,DeLong
+F,Cellular component terms,membrane [GO:0016020],185,112,73,Deep-Palm,0.9222113502935421,0.8857788027059209,0.9586438978811632,DeLong
+F,Cellular component terms,membrane [GO:0016020],185,112,73,pCysMod,0.8330479452054794,0.7862627921014699,0.8798330983094892,DeLong
+F,Cellular component terms,membrane [GO:0016020],185,112,73,GPS-Palm,0.8134173189823876,0.7447873112594635,0.8820473267053118,DeLong
+F,Cellular component terms,membrane [GO:0016020],185,112,73,MusiteDeep,0.6287915851272016,0.5447346275321405,0.7128485427222624,DeLong
+F,Cellular component terms,mitochondrion [GO:0005739],175,141,34,Deep-Palm,0.9313725490196078,0.8958300410208542,0.9669150570183611,DeLong
+F,Cellular component terms,mitochondrion [GO:0005739],175,141,34,pCysMod,0.8036086775135586,0.7448749914463301,0.8623423635807873,DeLong
+F,Cellular component terms,mitochondrion [GO:0005739],175,141,34,GPS-Palm,0.6608260325406757,0.5409076348241153,0.7807444302572359,DeLong
+F,Cellular component terms,mitochondrion [GO:0005739],175,141,34,MusiteDeep,0.49468085106382975,0.3765208390787741,0.6128408630488847,DeLong
+F,Cellular component terms,extracellular region [GO:0005576],140,63,77,Deep-Palm,0.9084724799010513,0.8621463823722244,0.954798577429878,DeLong
+F,Cellular component terms,extracellular region [GO:0005576],140,63,77,pCysMod,0.774582560296846,0.7089161864874899,0.8402489341062022,DeLong
+F,Cellular component terms,extracellular region [GO:0005576],140,63,77,GPS-Palm,0.7336631622345908,0.6520124187770266,0.8153139056921548,DeLong
+F,Cellular component terms,extracellular region [GO:0005576],140,63,77,MusiteDeep,0.5911152339723768,0.49627227719393885,0.6859581907508147,DeLong
+F,Cellular component terms,nucleoplasm [GO:0005654],131,84,47,Deep-Palm,0.9156534954407294,0.8681320650074037,0.9631749258740555,DeLong
+F,Cellular component terms,nucleoplasm [GO:0005654],131,84,47,pCysMod,0.798885511651469,0.7392320366955646,0.8585389866073735,DeLong
+F,Cellular component terms,nucleoplasm [GO:0005654],131,84,47,GPS-Palm,0.729483282674772,0.6328221357562813,0.826144429593263,DeLong
+F,Cellular component terms,nucleoplasm [GO:0005654],131,84,47,MusiteDeep,0.5502786220871327,0.44223733586202163,0.6583199083122439,DeLong
+F,Cellular component terms,endoplasmic reticulum [GO:0005783],109,85,24,Deep-Palm,0.9215686274509804,0.8671385183245298,0.9759987365774311,DeLong
+F,Cellular component terms,endoplasmic reticulum [GO:0005783],109,85,24,pCysMod,0.803921568627451,0.7478111349448071,0.8600320023100949,DeLong
+F,Cellular component terms,endoplasmic reticulum [GO:0005783],109,85,24,GPS-Palm,0.8137254901960785,0.7001498078090101,0.9273011725831467,DeLong
+F,Cellular component terms,endoplasmic reticulum [GO:0005783],109,85,24,MusiteDeep,0.6928921568627451,0.5663420320610071,0.8194422816644835,DeLong
+F,Cellular component terms,extracellular exosome [GO:0070062],86,67,19,Deep-Palm,0.8900235663786331,0.816370174857562,0.9636769578997038,DeLong
+F,Cellular component terms,extracellular exosome [GO:0070062],86,67,19,pCysMod,0.7761194029850746,0.7161357633068857,0.8361030426632632,DeLong
+F,Cellular component terms,extracellular exosome [GO:0070062],86,67,19,GPS-Palm,0.7297721916732129,0.5726308749905072,0.8869135083559182,DeLong
+F,Cellular component terms,extracellular exosome [GO:0070062],86,67,19,MusiteDeep,0.7140612725844463,0.5680461094394348,0.860076435729458,DeLong
+F,Cellular component terms,endoplasmic reticulum membrane [GO:0005789],81,60,21,Deep-Palm,0.9492063492063492,0.9065429491171069,0.9918697492955915,DeLong
+F,Cellular component terms,endoplasmic reticulum membrane [GO:0005789],81,60,21,pCysMod,0.8158730158730158,0.7497848353765777,0.881961196369454,DeLong
+F,Cellular component terms,endoplasmic reticulum membrane [GO:0005789],81,60,21,GPS-Palm,0.7825396825396826,0.6436430831329667,0.9214362819463986,DeLong
+F,Cellular component terms,endoplasmic reticulum membrane [GO:0005789],81,60,21,MusiteDeep,0.7170634920634921,0.5911167612357251,0.8430102228912588,DeLong
+G,Molecular function terms,ATP binding [GO:0005524],160,89,71,Deep-Palm,0.8822598512422852,0.8317691481274851,0.9327505543570853,DeLong
+G,Molecular function terms,ATP binding [GO:0005524],160,89,71,pCysMod,0.7283589175502453,0.6692686144369712,0.7874492206635192,DeLong
+G,Molecular function terms,ATP binding [GO:0005524],160,89,71,GPS-Palm,0.787387244817218,0.7162865350115261,0.8584879546229097,DeLong
+G,Molecular function terms,ATP binding [GO:0005524],160,89,71,MusiteDeep,0.6211425858521917,0.5322787295887098,0.7100064421156737,DeLong
+G,Molecular function terms,identical protein binding [GO:0042802],140,109,31,Deep-Palm,0.907664989641906,0.8465030175261317,0.9688269617576803,DeLong
+G,Molecular function terms,identical protein binding [GO:0042802],140,109,31,pCysMod,0.8092630955904115,0.7585473049943492,0.8599788861864737,DeLong
+G,Molecular function terms,identical protein binding [GO:0042802],140,109,31,GPS-Palm,0.7777448949393312,0.6764856497539337,0.8790041401247294,DeLong
+G,Molecular function terms,identical protein binding [GO:0042802],140,109,31,MusiteDeep,0.6097957975732465,0.491779070435734,0.7278125247107589,DeLong
+G,Molecular function terms,zinc ion binding [GO:0008270],81,31,50,Deep-Palm,0.8380645161290323,0.7524784524859364,0.9236505797721283,DeLong
+G,Molecular function terms,zinc ion binding [GO:0008270],81,31,50,pCysMod,0.8019354838709677,0.7127775255580793,0.8910934421838559,DeLong
+G,Molecular function terms,zinc ion binding [GO:0008270],81,31,50,GPS-Palm,0.7393548387096774,0.6283858921285543,0.8503237852908003,DeLong
+G,Molecular function terms,zinc ion binding [GO:0008270],81,31,50,MusiteDeep,0.6632258064516129,0.5447161509169274,0.7817354619862986,DeLong
